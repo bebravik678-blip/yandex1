@@ -1,0 +1,17 @@
+.header {
+  position: relative;
+  z-index: 1;
+  padding: var(--section-padding, 20px 40px);
+}
+
+.text-content {
+  padding: var(--section-padding, 20px 40px);
+}
+
+.icons {
+  padding: var(--section-padding, 20px 40px);
+}
+
+.icons__text-wrapper {
+  margin-block-end: 1em;
+}
